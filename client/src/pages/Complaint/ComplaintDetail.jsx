@@ -14,7 +14,8 @@ import {
   Sparkles,
   Send,
   Wrench,
-  ChevronRight
+  ChevronRight,
+  Camera
 } from "lucide-react";
 import { toast } from "sonner";
 import Navbar from "../../components/layout/Navbar";

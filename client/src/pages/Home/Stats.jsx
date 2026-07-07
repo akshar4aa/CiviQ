@@ -1,6 +1,11 @@
 import { motion } from "framer-motion";
-import CountUp from "react-countup";
+import CountUpComponent from "react-countup";
 import { CheckCircle2, Clock, Cpu, Landmark } from "lucide-react";
+
+// Safe ESM/CJS interoperability resolution for react-countup
+const CountUp = typeof CountUpComponent === "function"
+  ? CountUpComponent
+  : (CountUpComponent.default || CountUpComponent);
 
 const Stats = () => {
   const statsData = [
